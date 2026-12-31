@@ -1,0 +1,2261 @@
+{
+"Nourriture": {
+"en": "Food",
+"ja": "食べ物",
+"es": "Comida",
+"it": "Cibo",
+"de": "Essen",
+"nl": "Eten",
+"ru": "Еда"
+},
+"Objets": {
+"en": "Items",
+"ja": "アイテム",
+"es": "Objetos",
+"it": "Oggetti",
+"de": "Gegenstände",
+"nl": "Voorwerpen",
+"ru": "Предметы"
+},
+"Insectes / poissons": {
+"en": "Bugs / fish",
+"ja": "虫・魚",
+"es": "Insectos / peces",
+"it": "Insetti / pesci",
+"de": "Insekten / Fische",
+"nl": "Insecten / vissen",
+"ru": "Насекомые / рыбы"
+},
+"Équipements": {
+"en": "Equipment",
+"ja": "そうび",
+"es": "Equipamiento",
+"it": "Equipaggiamento",
+"de": "Ausrüstung",
+"nl": "Uitrusting",
+"ru": "Снаряжение"
+},
+"Âmes": {
+"en": "Souls",
+"ja": "魂",
+"es": "Almas",
+"it": "Anime",
+"de": "Seelen",
+"nl": "Zielen",
+"ru": "Души"
+},
+"Objets importants": {
+"en": "Key items",
+"ja": "だいじなもの",
+"es": "Objetos importantes",
+"it": "Oggetti importanti",
+"de": "Wichtige Gegenstände",
+"nl": "Belangrijke voorwerpen",
+"ru": "Важные предметы"
+},
+"Spectres psychiques": {
+"en": "Psychic Specters",
+"ja": "真打",
+"es": "Mentespectros",
+"it": "Psicospettri",
+"de": "Psychic Specters",
+"nl": "Psychic Specters",
+"ru": "Psychic Specters"
+},
+"Esprits farceurs": {
+"en": "Bony Spirits",
+"ja": "元祖",
+"es": "Fantasqueletos",
+"it": "Spiritossi",
+"de": "Bony Spirits",
+"nl": "Bony Spirits",
+"ru": "Bony Spirits"
+},
+"Fantômes bouffis": {
+"en": "Fleshy Souls",
+"ja": "本家",
+"es": "Carnánimas",
+"it": "Polpanime",
+"de": "Fleshy Souls",
+"nl": "Fleshy Souls",
+"ru": "Fleshy Souls"
+},
+"USA / Europe": {
+"en": "USA / Europe",
+"ja": "アメリカ版・ヨーロッパ版",
+"es": "EE. UU. / Europa",
+"it": "USA / Europa",
+"de": "USA / Europa",
+"nl": "VS / Europa",
+"ru": "США / Европа"
+},
+"Tempura (Japon)": {
+"en": "Tempura (Japan)",
+"ja": "テンプラ",
+"es": "Tempura (Japón)",
+"it": "Tempura (Giappone)",
+"de": "Tempura (Japan)",
+"nl": "Tempura (Japan)",
+"ru": "Tempura (Япония)"
+},
+"Sushi (Japon)": {
+"en": "Sushi (Japan)",
+"ja": "スシ",
+"es": "Sushi (Japón)",
+"it": "Sushi (Giappone)",
+"de": "Sushi (Japan)",
+"nl": "Sushi (Japan)",
+"ru": "Sushi (Япония)"
+},
+"Sukiyaki (Japon)": {
+"en": "Sukiyaki (Japan)",
+"ja": "スキヤキ",
+"es": "Sukiyaki (Japón)",
+"it": "Sukiyaki (Giappone)",
+"de": "Sukiyaki (Japan)",
+"nl": "Sukiyaki (Japan)",
+"ru": "Sukiyaki (Япония)"
+},
+"Attaque": {
+"en": "Attack",
+"ja": "こうげき",
+"es": "Ataque",
+"it": "Attacco",
+"de": "Angriff",
+"nl": "Aanval",
+"ru": "Атака"
+},
+"Technique": {
+"en": "Technique",
+"ja": "ようじゅつ",
+"es": "Técnica",
+"it": "Tecnica",
+"de": "Technik",
+"nl": "Techniek",
+"ru": "Техника"
+},
+"Âme suprême": {
+"en": "Soultimate",
+"ja": "必殺技",
+"es": "Animáximum",
+"it": "Energimax",
+"de": "Ultiseel",
+"nl": "Soultimate",
+"ru": "Soultimate"
+},
+"Âmultime": {
+"en": "Soultimate",
+"ja": "必殺技",
+"es": "Animáximum",
+"it": "Energimax",
+"de": "Ultiseel",
+"nl": "Soultimate",
+"ru": "Soultimate"
+},
+"PV": {
+"en": "HP",
+"ja": "HP",
+"es": "PV",
+"it": "PS",
+"de": "LP",
+"nl": "HP",
+"ru": "HP"
+},
+"Force": {
+"en": "Strength",
+"ja": "ちから",
+"es": "Fuerza",
+"it": "Forza",
+"de": "Stärke",
+"nl": "Kracht",
+"ru": "Сила"
+},
+"Esprit": {
+"en": "Spirit",
+"ja": "ようりょく",
+"es": "Espíritu",
+"it": "Spirito",
+"de": "Geist",
+"nl": "Geest",
+"ru": "Дух"
+},
+"Défense": {
+"en": "Defence",
+"ja": "まもり",
+"es": "Defensa",
+"it": "Difesa",
+"de": "Abwehr",
+"nl": "Verdediging",
+"ru": "Защита"
+},
+"Vitesse": {
+"en": "Speed",
+"ja": "すばやさ",
+"es": "Velocidad",
+"it": "Velocità",
+"de": "Tempo",
+"nl": "Snelheid",
+"ru": "Скорость"
+},
+"FOR": {
+"en": "STR",
+"ja": "ちから",
+"es": "FUE",
+"it": "FOR",
+"de": "STK",
+"nl": "KRA",
+"ru": "СИЛ"
+},
+"ESP": {
+"en": "SPR",
+"ja": "ようりょく",
+"es": "ESP",
+"it": "SPIR",
+"de": "GST",
+"nl": "GEE",
+"ru": "ДУХ"
+},
+"DÉF": {
+"en": "DEF",
+"ja": "まもり",
+"es": "DEF",
+"it": "DIF",
+"de": "ABW",
+"nl": "VER",
+"ru": "ЗАЩ"
+},
+"VIT": {
+"en": "SPD",
+"ja": "すばやさ",
+"es": "VEL",
+"it": "VEL",
+"de": "TMP",
+"nl": "SNE",
+"ru": "СКО"
+},
+"Jeux 1, 2 et 3": {
+"en": "Games 1, 2 and 3",
+"ja": "1・2・3 対応",
+"es": "Juegos 1, 2 y 3",
+"it": "Giochi 1, 2 e 3",
+"de": "Spiele 1, 2 und 3",
+"nl": "Spel 1, 2 en 3",
+"ru": "Игры 1, 2 и 3"
+},
+"Éditeur de sauvegarde": {
+"en": "Save editor",
+"ja": "セーブエディター",
+"es": "Editor de partidas",
+"it": "Editor di salvataggi",
+"de": "Spielstand-Editor",
+"nl": "Save-editor",
+"ru": "Редактор сохранений"
+},
+"Chemin de l'émulateur invalide (Azahar / AzaharPlus).": {
+"en": "Invalid emulator path (Azahar / AzaharPlus).",
+"ja": "エミュレーターのパスが正しくありません（Azahar / AzaharPlus）。",
+"es": "Ruta del emulador no válida (Azahar / AzaharPlus).",
+"it": "Percorso dell'emulatore non valido (Azahar / AzaharPlus).",
+"de": "Ungültiger Emulator-Pfad (Azahar / AzaharPlus).",
+"nl": "Ongeldig pad van de emulator (Azahar / AzaharPlus).",
+"ru": "Неверный путь к эмулятору (Azahar / AzaharPlus)."
+},
+"Chemin de la ROM invalide.": {
+"en": "Invalid ROM path.",
+"ja": "ROMのパスが正しくありません。",
+"es": "Ruta de la ROM no válida.",
+"it": "Percorso della ROM non valido.",
+"de": "Ungültiger ROM-Pfad.",
+"nl": "Ongeldig pad van de ROM.",
+"ru": "Неверный путь к ROM."
+},
+"Sauvegarde (game1.yw)": {
+"en": "Save file (game1.yw)",
+"ja": "セーブデータ (game1.yw)",
+"es": "Partida (game1.yw)",
+"it": "Salvataggio (game1.yw)",
+"de": "Spielstand (game1.yw)",
+"nl": "Save (game1.yw)",
+"ru": "Сохранение (game1.yw)"
+},
+"Émulateur (azahar.exe)": {
+"en": "Emulator (azahar.exe)",
+"ja": "エミュレーター (azahar.exe)",
+"es": "Emulador (azahar.exe)",
+"it": "Emulatore (azahar.exe)",
+"de": "Emulator (azahar.exe)",
+"nl": "Emulator (azahar.exe)",
+"ru": "Эмулятор (azahar.exe)"
+},
+"Ouvre un fichier game1.yw (de préférence une COPIE).": {
+"en": "Open a game1.yw file (preferably a COPY).",
+"ja": "game1.yw を開いてください（コピーの使用をおすすめします）。",
+"es": "Abre un archivo game1.yw (mejor una COPIA).",
+"it": "Apri un file game1.yw (meglio una COPIA).",
+"de": "Öffne eine game1.yw (am besten eine KOPIE).",
+"nl": "Open een game1.yw-bestand (liefst een KOPIE).",
+"ru": "Откройте файл game1.yw (лучше КОПИЮ)."
+},
+"Ouvre un game1.yw de Yo-kai Watch 1 (de préférence une COPIE).": {
+"en": "Open a Yo-kai Watch 1 game1.yw (preferably a COPY).",
+"ja": "妖怪ウォッチの game1.yw を開いてください（コピーの使用をおすすめします）。",
+"es": "Abre un game1.yw de Yo-kai Watch 1 (mejor una COPIA).",
+"it": "Apri un game1.yw di Yo-kai Watch 1 (meglio una COPIA).",
+"de": "Öffne eine game1.yw von Yo-kai Watch 1 (am besten eine KOPIE).",
+"nl": "Open een game1.yw van Yo-kai Watch 1 (liefst een KOPIE).",
+"ru": "Откройте game1.yw из Yo-kai Watch 1 (лучше КОПИЮ)."
+},
+"Ouvre un game1.yw de Yo-kai Watch 3, avec son head.yw à côté (de préférence une COPIE).": {
+"en": "Open a Yo-kai Watch 3 game1.yw with its head.yw next to it (preferably a COPY).",
+"ja": "妖怪ウォッチ3の game1.yw を開いてください。head.yw も同じフォルダーに必要です（コピーの使用をおすすめします）。",
+"es": "Abre un game1.yw de Yo-kai Watch 3 con su head.yw al lado (mejor una COPIA).",
+"it": "Apri un game1.yw di Yo-kai Watch 3 con il suo head.yw accanto (meglio una COPIA).",
+"de": "Öffne eine game1.yw von Yo-kai Watch 3 mit der head.yw daneben (am besten eine KOPIE).",
+"nl": "Open een game1.yw van Yo-kai Watch 3 met de head.yw ernaast (liefst een KOPIE).",
+"ru": "Откройте game1.yw из Yo-kai Watch 3, рядом должен лежать head.yw (лучше КОПИЮ)."
+},
+"Général": {
+"en": "General",
+"ja": "全般",
+"es": "General",
+"it": "Generale",
+"de": "Allgemein",
+"nl": "Algemeen",
+"ru": "Общее"
+},
+"Inventaire": {
+"en": "Inventory",
+"ja": "もちもの",
+"es": "Inventario",
+"it": "Inventario",
+"de": "Inventar",
+"nl": "Inventaris",
+"ru": "Инвентарь"
+},
+"Objet": {
+"en": "Item",
+"ja": "アイテム",
+"es": "Objeto",
+"it": "Oggetto",
+"de": "Gegenstand",
+"nl": "Voorwerp",
+"ru": "Предмет"
+},
+"Quantité": {
+"en": "Quantity",
+"ja": "個数",
+"es": "Cantidad",
+"it": "Quantità",
+"de": "Anzahl",
+"nl": "Aantal",
+"ru": "Количество"
+},
+"Quantité…": {
+"en": "Quantity…",
+"ja": "個数…",
+"es": "Cantidad…",
+"it": "Quantità…",
+"de": "Anzahl…",
+"nl": "Aantal…",
+"ru": "Количество…"
+},
+"Clé interne": {
+"en": "Internal key",
+"ja": "内部キー",
+"es": "Clave interna",
+"it": "Chiave interna",
+"de": "Interner Schlüssel",
+"nl": "Interne sleutel",
+"ru": "Внутренний ключ"
+},
+"Nouvelle quantité (0-99) :": {
+"en": "New quantity (0-99):",
+"ja": "新しい個数 (0-99)：",
+"es": "Nueva cantidad (0-99):",
+"it": "Nuova quantità (0-99):",
+"de": "Neue Anzahl (0-99):",
+"nl": "Nieuw aantal (0-99):",
+"ru": "Новое количество (0-99):"
+},
+"Nouvelle quantité (1-99) :": {
+"en": "New quantity (1-99):",
+"ja": "新しい個数 (1-99)：",
+"es": "Nueva cantidad (1-99):",
+"it": "Nuova quantità (1-99):",
+"de": "Neue Anzahl (1-99):",
+"nl": "Nieuw aantal (1-99):",
+"ru": "Новое количество (1-99):"
+},
+"Quantité (1-99) :": {
+"en": "Quantity (1-99):",
+"ja": "個数 (1-99)：",
+"es": "Cantidad (1-99):",
+"it": "Quantità (1-99):",
+"de": "Anzahl (1-99):",
+"nl": "Aantal (1-99):",
+"ru": "Количество (1-99):"
+},
+"Quantité modifiée": {
+"en": "Quantity changed",
+"ja": "個数を変更しました",
+"es": "Cantidad modificada",
+"it": "Quantità modificata",
+"de": "Anzahl geändert",
+"nl": "Aantal gewijzigd",
+"ru": "Количество изменено"
+},
+"Modifier la quantité": {
+"en": "Change quantity",
+"ja": "個数を変更",
+"es": "Cambiar cantidad",
+"it": "Modifica quantità",
+"de": "Anzahl ändern",
+"nl": "Aantal wijzigen",
+"ru": "Изменить количество"
+},
+"Ajouter un objet (nourriture, objets, insectes, poissons)": {
+"en": "Add an item (food, items, bugs, fish)",
+"ja": "アイテムを追加（食べ物・アイテム・虫・魚）",
+"es": "Añadir un objeto (comida, objetos, insectos, peces)",
+"it": "Aggiungi un oggetto (cibo, oggetti, insetti, pesci)",
+"de": "Gegenstand hinzufügen (Essen, Gegenstände, Insekten, Fische)",
+"nl": "Voorwerp toevoegen (eten, voorwerpen, insecten, vissen)",
+"ru": "Добавить предмет (еда, предметы, насекомые, рыбы)"
+},
+"Ajouter un objet": {
+"en": "Add an item",
+"ja": "アイテムを追加",
+"es": "Añadir un objeto",
+"it": "Aggiungi un oggetto",
+"de": "Gegenstand hinzufügen",
+"nl": "Voorwerp toevoegen",
+"ru": "Добавить предмет"
+},
+"Ajouter un objet…": {
+"en": "Add an item…",
+"ja": "アイテムを追加…",
+"es": "Añadir objeto…",
+"it": "Aggiungi oggetto…",
+"de": "Gegenstand hinzufügen…",
+"nl": "Voorwerp toevoegen…",
+"ru": "Добавить предмет…"
+},
+"Équipement": {
+"en": "Equipment",
+"ja": "そうび",
+"es": "Equipamiento",
+"it": "Equipaggiamento",
+"de": "Ausrüstung",
+"nl": "Uitrusting",
+"ru": "Снаряжение"
+},
+"Ajouter un équipement": {
+"en": "Add equipment",
+"ja": "そうびを追加",
+"es": "Añadir equipamiento",
+"it": "Aggiungi equipaggiamento",
+"de": "Ausrüstung hinzufügen",
+"nl": "Uitrusting toevoegen",
+"ru": "Добавить снаряжение"
+},
+"Ajouter un équipement…": {
+"en": "Add equipment…",
+"ja": "そうびを追加…",
+"es": "Añadir equipamiento…",
+"it": "Aggiungi equipaggiamento…",
+"de": "Ausrüstung hinzufügen…",
+"nl": "Uitrusting toevoegen…",
+"ru": "Добавить снаряжение…"
+},
+"Code": {
+"en": "Code",
+"ja": "コード",
+"es": "Código",
+"it": "Codice",
+"de": "Code",
+"nl": "Code",
+"ru": "Код"
+},
+"Ajouter un objet important": {
+"en": "Add a key item",
+"ja": "だいじなものを追加",
+"es": "Añadir un objeto importante",
+"it": "Aggiungi un oggetto importante",
+"de": "Wichtigen Gegenstand hinzufügen",
+"nl": "Belangrijk voorwerp toevoegen",
+"ru": "Добавить важный предмет"
+},
+"Ajouter un objet important…": {
+"en": "Add a key item…",
+"ja": "だいじなものを追加…",
+"es": "Añadir objeto importante…",
+"it": "Aggiungi oggetto importante…",
+"de": "Wichtigen Gegenstand hinzufügen…",
+"nl": "Belangrijk voorwerp toevoegen…",
+"ru": "Добавить важный предмет…"
+},
+"Objet important": {
+"en": "Key item",
+"ja": "だいじなもの",
+"es": "Objeto importante",
+"it": "Oggetto importante",
+"de": "Wichtiger Gegenstand",
+"nl": "Belangrijk voorwerp",
+"ru": "Важный предмет"
+},
+"Yo-kai": {
+"en": "Yo-kai",
+"ja": "妖怪",
+"es": "Yo-kai",
+"it": "Yo-kai",
+"de": "Yo-kai",
+"nl": "Yo-kai",
+"ru": "Ёкаи"
+},
+"Empl.": {
+"en": "Slot",
+"ja": "番号",
+"es": "Lugar",
+"it": "Posto",
+"de": "Platz",
+"nl": "Plek",
+"ru": "Ячейка"
+},
+"Niveau": {
+"en": "Level",
+"ja": "レベル",
+"es": "Nivel",
+"it": "Livello",
+"de": "Level",
+"nl": "Level",
+"ru": "Уровень"
+},
+"Version": {
+"en": "Version",
+"ja": "バージョン",
+"es": "Versión",
+"it": "Versione",
+"de": "Version",
+"nl": "Versie",
+"ru": "Версия"
+},
+"Personnalité": {
+"en": "Personality",
+"ja": "性格",
+"es": "Personalidad",
+"it": "Personalità",
+"de": "Persönlichkeit",
+"nl": "Persoonlijkheid",
+"ru": "Характер"
+},
+"Personnalité…": {
+"en": "Personality…",
+"ja": "性格…",
+"es": "Personalidad…",
+"it": "Personalità…",
+"de": "Persönlichkeit…",
+"nl": "Persoonlijkheid…",
+"ru": "Характер…"
+},
+"Personnalité - %s": {
+"en": "Personality - %s",
+"ja": "性格 - %s",
+"es": "Personalidad - %s",
+"it": "Personalità - %s",
+"de": "Persönlichkeit - %s",
+"nl": "Persoonlijkheid - %s",
+"ru": "Характер - %s"
+},
+"Médaillium": {
+"en": "Medallium",
+"ja": "妖怪大辞典",
+"es": "Medálium",
+"it": "Medaglium",
+"de": "Medaillium",
+"nl": "Medallium",
+"ru": "Медаллиум"
+},
+"oui": {
+"en": "yes",
+"ja": "はい",
+"es": "sí",
+"it": "sì",
+"de": "ja",
+"nl": "ja",
+"ru": "да"
+},
+"non": {
+"en": "no",
+"ja": "いいえ",
+"es": "no",
+"it": "no",
+"de": "nein",
+"nl": "nee",
+"ru": "нет"
+},
+"Niveau (1-99) :": {
+"en": "Level (1-99):",
+"ja": "レベル (1-99)：",
+"es": "Nivel (1-99):",
+"it": "Livello (1-99):",
+"de": "Level (1-99):",
+"nl": "Level (1-99):",
+"ru": "Уровень (1-99):"
+},
+"Niveau (1-99)": {
+"en": "Level (1-99)",
+"ja": "レベル (1-99)",
+"es": "Nivel (1-99)",
+"it": "Livello (1-99)",
+"de": "Level (1-99)",
+"nl": "Level (1-99)",
+"ru": "Уровень (1-99)"
+},
+"Niveau du nouveau Yo-kai (1-99) :": {
+"en": "Level of the new Yo-kai (1-99):",
+"ja": "追加する妖怪のレベル (1-99)：",
+"es": "Nivel del nuevo Yo-kai (1-99):",
+"it": "Livello del nuovo Yo-kai (1-99):",
+"de": "Level des neuen Yo-kai (1-99):",
+"nl": "Level van de nieuwe Yo-kai (1-99):",
+"ru": "Уровень нового ёкая (1-99):"
+},
+"PV actuels :": {
+"en": "Current HP:",
+"ja": "現在のHP：",
+"es": "PV actuales:",
+"it": "PS attuali:",
+"de": "Aktuelle LP:",
+"nl": "Huidige HP:",
+"ru": "Текущие HP:"
+},
+"PV actuels": {
+"en": "Current HP",
+"ja": "現在のHP",
+"es": "PV actuales",
+"it": "PS attuali",
+"de": "Aktuelle LP",
+"nl": "Huidige HP",
+"ru": "Текущие HP"
+},
+"PV actuels (1-999)": {
+"en": "Current HP (1-999)",
+"ja": "現在のHP (1-999)",
+"es": "PV actuales (1-999)",
+"it": "PS attuali (1-999)",
+"de": "Aktuelle LP (1-999)",
+"nl": "Huidige HP (1-999)",
+"ru": "Текущие HP (1-999)"
+},
+"XP dans le niveau": {
+"en": "XP within the level",
+"ja": "レベル内の経験値",
+"es": "EXP en el nivel",
+"it": "ESP nel livello",
+"de": "EP im Level",
+"nl": "XP binnen het level",
+"ru": "Опыт на уровне"
+},
+"Changer l'espèce (expérimental)": {
+"en": "Change species (experimental)",
+"ja": "種類を変更（実験的）",
+"es": "Cambiar especie (experimental)",
+"it": "Cambia specie (sperimentale)",
+"de": "Art ändern (experimentell)",
+"nl": "Soort wijzigen (experimenteel)",
+"ru": "Сменить вид (эксперимент)"
+},
+"Espèce… (expérimental)": {
+"en": "Species… (experimental)",
+"ja": "種類…（実験的）",
+"es": "Especie… (experimental)",
+"it": "Specie… (sperimentale)",
+"de": "Art… (experimentell)",
+"nl": "Soort… (experimenteel)",
+"ru": "Вид… (эксперимент)"
+},
+"Ajouter…": {
+"en": "Add…",
+"ja": "追加…",
+"es": "Añadir…",
+"it": "Aggiungi…",
+"de": "Hinzufügen…",
+"nl": "Toevoegen…",
+"ru": "Добавить…"
+},
+"Modifier…": {
+"en": "Edit…",
+"ja": "編集…",
+"es": "Modificar…",
+"it": "Modifica…",
+"de": "Bearbeiten…",
+"nl": "Bewerken…",
+"ru": "Изменить…"
+},
+"Modifier": {
+"en": "Edit",
+"ja": "編集",
+"es": "Modificar",
+"it": "Modifica",
+"de": "Bearbeiten",
+"nl": "Bewerken",
+"ru": "Изменить"
+},
+"Modifier %s": {
+"en": "Edit %s",
+"ja": "%s を編集",
+"es": "Modificar %s",
+"it": "Modifica %s",
+"de": "%s bearbeiten",
+"nl": "%s bewerken",
+"ru": "Изменить: %s"
+},
+"Supprimer": {
+"en": "Delete",
+"ja": "削除",
+"es": "Eliminar",
+"it": "Elimina",
+"de": "Löschen",
+"nl": "Verwijderen",
+"ru": "Удалить"
+},
+"Niveau / PV…": {
+"en": "Level / HP…",
+"ja": "レベル / HP…",
+"es": "Nivel / PV…",
+"it": "Livello / PS…",
+"de": "Level / LP…",
+"nl": "Level / HP…",
+"ru": "Уровень / HP…"
+},
+"Statistiques…": {
+"en": "Stats…",
+"ja": "ステータス…",
+"es": "Estadísticas…",
+"it": "Statistiche…",
+"de": "Werte…",
+"nl": "Statistieken…",
+"ru": "Характеристики…"
+},
+"Statistiques": {
+"en": "Stats",
+"ja": "ステータス",
+"es": "Estadísticas",
+"it": "Statistiche",
+"de": "Werte",
+"nl": "Statistieken",
+"ru": "Характеристики"
+},
+"Statistiques - %s": {
+"en": "Stats - %s",
+"ja": "ステータス - %s",
+"es": "Estadísticas - %s",
+"it": "Statistiche - %s",
+"de": "Werte - %s",
+"nl": "Statistieken - %s",
+"ru": "Характеристики - %s"
+},
+"Attaques…": {
+"en": "Attacks…",
+"ja": "技…",
+"es": "Ataques…",
+"it": "Attacchi…",
+"de": "Angriffe…",
+"nl": "Aanvallen…",
+"ru": "Атаки…"
+},
+"Attaques": {
+"en": "Attacks",
+"ja": "技",
+"es": "Ataques",
+"it": "Attacchi",
+"de": "Angriffe",
+"nl": "Aanvallen",
+"ru": "Атаки"
+},
+"Niveaux des attaques - %s": {
+"en": "Attack levels - %s",
+"ja": "技レベル - %s",
+"es": "Niveles de ataque - %s",
+"it": "Livelli degli attacchi - %s",
+"de": "Angriffslevel - %s",
+"nl": "Aanvalslevels - %s",
+"ru": "Уровни атак - %s"
+},
+"Version EF/FB": {
+"en": "BS/FS version",
+"ja": "元祖/本家",
+"es": "Versión BS/FS",
+"it": "Versione BS/FS",
+"de": "Version BS/FS",
+"nl": "Versie BS/FS",
+"ru": "Версия BS/FS"
+},
+"Inscrire tous au Médaillium": {
+"en": "Register all in the Medallium",
+"ja": "全員を妖怪大辞典に登録",
+"es": "Registrar todos en el Medálium",
+"it": "Registra tutti nel Medaglium",
+"de": "Alle ins Medaillium eintragen",
+"nl": "Alle in het Medallium zetten",
+"ru": "Внести всех в Медаллиум"
+},
+"Inscrire la boîte au Médaillium": {
+"en": "Register the box in the Medallium",
+"ja": "ボックスを妖怪大辞典に登録",
+"es": "Registrar la caja en el Medálium",
+"it": "Registra il box nel Medaglium",
+"de": "Box ins Medaillium eintragen",
+"nl": "Box in het Medallium zetten",
+"ru": "Внести всех в Медаллиум"
+},
+"Exporter (.yk2)": {
+"en": "Export (.yk2)",
+"ja": "書き出し (.yk2)",
+"es": "Exportar (.yk2)",
+"it": "Esporta (.yk2)",
+"de": "Exportieren (.yk2)",
+"nl": "Exporteren (.yk2)",
+"ru": "Экспорт (.yk2)"
+},
+"Importer (.yk2)": {
+"en": "Import (.yk2)",
+"ja": "読み込み (.yk2)",
+"es": "Importar (.yk2)",
+"it": "Importa (.yk2)",
+"de": "Importieren (.yk2)",
+"nl": "Importeren (.yk2)",
+"ru": "Импорт (.yk2)"
+},
+"Valeurs brutes…": {
+"en": "Raw values…",
+"ja": "生データ…",
+"es": "Valores brutos…",
+"it": "Valori grezzi…",
+"de": "Rohwerte…",
+"nl": "Ruwe waarden…",
+"ru": "Сырые значения…"
+},
+"Valeurs brutes": {
+"en": "Raw values",
+"ja": "生データ",
+"es": "Valores brutos",
+"it": "Valori grezzi",
+"de": "Rohwerte",
+"nl": "Ruwe waarden",
+"ru": "Сырые значения"
+},
+"Valeurs brutes - %s (avancé)": {
+"en": "Raw values - %s (advanced)",
+"ja": "生データ - %s（上級者向け）",
+"es": "Valores brutos - %s (avanzado)",
+"it": "Valori grezzi - %s (avanzato)",
+"de": "Rohwerte - %s (Experten)",
+"nl": "Ruwe waarden - %s (gevorderd)",
+"ru": "Сырые значения - %s (для опытных)"
+},
+"Ajouter un Yo-kai": {
+"en": "Add a Yo-kai",
+"ja": "妖怪を追加",
+"es": "Añadir un Yo-kai",
+"it": "Aggiungi uno Yo-kai",
+"de": "Yo-kai hinzufügen",
+"nl": "Yo-kai toevoegen",
+"ru": "Добавить ёкая"
+},
+"Journal (head.yw)": {
+"en": "Journal (head.yw)",
+"ja": "日記 (head.yw)",
+"es": "Diario (head.yw)",
+"it": "Diario (head.yw)",
+"de": "Tagebuch (head.yw)",
+"nl": "Dagboek (head.yw)",
+"ru": "Журнал (head.yw)"
+},
+"Journal": {
+"en": "Journal",
+"ja": "日記",
+"es": "Diario",
+"it": "Diario",
+"de": "Tagebuch",
+"nl": "Dagboek",
+"ru": "Журнал"
+},
+"Équipe du journal synchronisée avec la boîte (6 Yo-kai maximum).": {
+"en": "Journal team synchronised with the box (6 Yo-kai maximum).",
+"ja": "日記のチームをボックスに合わせました（最大6体）。",
+"es": "Equipo del diario sincronizado con la caja (máximo 6 Yo-kai).",
+"it": "Squadra del diario sincronizzata con il box (massimo 6 Yo-kai).",
+"de": "Tagebuch-Team mit der Box abgeglichen (höchstens 6 Yo-kai).",
+"nl": "Dagboekteam gelijkgezet met de box (maximaal 6 Yo-kai).",
+"ru": "Команда журнала синхронизирована с ящиком (не более 6 ёкаев)."
+},
+"Cet objet est déjà dans l'inventaire : modifie sa quantité.": {
+"en": "This item is already in the inventory: change its quantity.",
+"ja": "このアイテムはすでにあります。個数を変更してください。",
+"es": "Este objeto ya está en el inventario: cambia su cantidad.",
+"it": "Questo oggetto è già nell'inventario: modificane la quantità.",
+"de": "Dieser Gegenstand ist schon im Inventar: Ändere die Anzahl.",
+"nl": "Dit voorwerp zit al in de inventaris: wijzig het aantal.",
+"ru": "Этот предмет уже есть в инвентаре: измените его количество."
+},
+"Cet objet est déjà présent.": {
+"en": "This item is already there.",
+"ja": "すでに持っています。",
+"es": "Este objeto ya está en la lista.",
+"it": "Questo oggetto è già presente.",
+"de": "Dieser Gegenstand ist schon vorhanden.",
+"nl": "Dit voorwerp is er al.",
+"ru": "Этот предмет уже есть."
+},
+"Liste pleine": {
+"en": "List full",
+"ja": "空きがありません",
+"es": "Lista llena",
+"it": "Elenco pieno",
+"de": "Liste voll",
+"nl": "Lijst vol",
+"ru": "Список заполнен"
+},
+"Valeur hors limites": {
+"en": "Value out of range",
+"ja": "値が範囲外です",
+"es": "Valor fuera de los límites",
+"it": "Valore fuori dai limiti",
+"de": "Wert außerhalb des Bereichs",
+"nl": "Waarde buiten het bereik",
+"ru": "Значение вне допустимых пределов"
+},
+"Structure de la sauvegarde non reconnue": {
+"en": "Save structure not recognised",
+"ja": "セーブデータの構造を認識できません",
+"es": "Estructura de la partida no reconocida",
+"it": "Struttura del salvataggio non riconosciuta",
+"de": "Aufbau des Spielstands nicht erkannt",
+"nl": "Structuur van de save niet herkend",
+"ru": "Структура сохранения не распознана"
+},
+"Cette sauvegarde est rangée d'une façon non gérée.": {
+"en": "This save is organised in a way that is not supported.",
+"ja": "このセーブデータの並び方には対応していません。",
+"es": "Esta partida está organizada de una forma no compatible.",
+"it": "Questo salvataggio è organizzato in un modo non supportato.",
+"de": "Dieser Spielstand ist auf eine nicht unterstützte Weise sortiert.",
+"nl": "Deze save is geordend op een manier die niet wordt ondersteund.",
+"ru": "Порядок данных в этом сохранении не поддерживается."
+},
+"Impossible de supprimer le dernier Yo-kai": {
+"en": "The last Yo-kai cannot be deleted",
+"ja": "最後の妖怪は削除できません",
+"es": "No se puede eliminar el último Yo-kai",
+"it": "Impossibile eliminare l'ultimo Yo-kai",
+"de": "Der letzte Yo-kai kann nicht gelöscht werden",
+"nl": "De laatste Yo-kai kan niet worden verwijderd",
+"ru": "Последнего ёкая удалить нельзя"
+},
+"Ce Yo-kai est un compagnon actif de la partie : retire-le d'abord de l'équipe en jeu.": {
+"en": "This Yo-kai is an active companion: remove it from the team in game first.",
+"ja": "この妖怪は同行中です。先にゲーム内でチームから外してください。",
+"es": "Este Yo-kai te acompaña en la partida: quítalo antes del equipo en el juego.",
+"it": "Questo Yo-kai ti accompagna nella partita: toglilo prima dalla squadra nel gioco.",
+"de": "Dieser Yo-kai begleitet dich gerade: Nimm ihn zuerst im Spiel aus dem Team.",
+"nl": "Deze Yo-kai vergezelt je nu: haal hem eerst in het spel uit het team.",
+"ru": "Этот ёкай сейчас с вами: сначала уберите его из команды в игре."
+},
+"Total trop élevé (%.1f > %d) : le jeu recalculerait les valeurs.": {
+"en": "Total too high (%.1f > %d): the game would recalculate the values.",
+"ja": "合計が大きすぎます (%.1f > %d)。ゲームが値を計算し直します。",
+"es": "Total demasiado alto (%.1f > %d): el juego recalcularía los valores.",
+"it": "Totale troppo alto (%.1f > %d): il gioco ricalcolerebbe i valori.",
+"de": "Summe zu hoch (%.1f > %d): Das Spiel würde die Werte neu berechnen.",
+"nl": "Totaal te hoog (%.1f > %d): het spel zou de waarden herberekenen.",
+"ru": "Сумма слишком велика (%.1f > %d): игра пересчитает значения."
+},
+"Total des stats trop élevé : %.1f / 40 (les PV comptent pour moitié)": {
+"en": "Stat total too high: %.1f / 40 (HP count for half)",
+"ja": "ステータスの合計が大きすぎます：%.1f / 40（HPは半分で計算）",
+"es": "Total de estadísticas demasiado alto: %.1f / 40 (los PV cuentan la mitad)",
+"it": "Totale delle statistiche troppo alto: %.1f / 40 (i PS valgono metà)",
+"de": "Summe der Werte zu hoch: %.1f / 40 (LP zählen halb)",
+"nl": "Totaal van de statistieken te hoog: %.1f / 40 (HP telt voor de helft)",
+"ru": "Сумма характеристик слишком велика: %.1f / 40 (HP считаются за половину)"
+},
+"Jeu : %s. Les listes d'ajout ne proposent que son contenu.": {
+"en": "Game: %s. The add lists only offer its content.",
+"ja": "ゲーム：%s。追加リストにはこのゲームの内容だけが表示されます。",
+"es": "Juego: %s. Las listas solo ofrecen su contenido.",
+"it": "Gioco: %s. Gli elenchi propongono solo il suo contenuto.",
+"de": "Spiel: %s. Die Listen zeigen nur seinen Inhalt.",
+"nl": "Spel: %s. De lijsten tonen alleen de inhoud daarvan.",
+"ru": "Игра: %s. В списках только её содержимое."
+},
+"Argent mis à jour (pense à enregistrer).": {
+"en": "Money updated (remember to save).",
+"ja": "おかねを変更しました（保存を忘れずに）。",
+"es": "Dinero actualizado (recuerda guardar).",
+"it": "Denaro aggiornato (ricorda di salvare).",
+"de": "Geld geändert (Speichern nicht vergessen).",
+"nl": "Geld bijgewerkt (vergeet niet op te slaan).",
+"ru": "Деньги изменены (не забудьте сохранить)."
+},
+" (pense à enregistrer).": {
+"en": " (remember to save).",
+"ja": "（保存を忘れずに）。",
+"es": " (recuerda guardar).",
+"it": " (ricorda di salvare).",
+"de": " (Speichern nicht vergessen).",
+"nl": " (vergeet niet op te slaan).",
+"ru": " (не забудьте сохранить)."
+},
+"Supprimer %s (emplacement %d) ?\nLes Yo-kai suivants remontent d'un cran.": {
+"en": "Delete %s (slot %d)?\nThe following Yo-kai move up one slot.",
+"ja": "%s（番号 %d）を削除しますか？\n後ろの妖怪は1つ前に詰められます。",
+"es": "¿Eliminar a %s (lugar %d)?\nLos Yo-kai siguientes suben un lugar.",
+"it": "Eliminare %s (posto %d)?\nGli Yo-kai successivi salgono di un posto.",
+"de": "%s löschen (Platz %d)?\nDie folgenden Yo-kai rücken einen Platz auf.",
+"nl": "%s verwijderen (plek %d)?\nDe volgende Yo-kai schuiven een plek op.",
+"ru": "Удалить %s (ячейка %d)?\nСледующие ёкаи сдвинутся на одну ячейку."
+},
+"+2 PV par cran": {
+"en": "+2 HP per step",
+"ja": "1段階ごとにHP+2",
+"es": "+2 PV por paso",
+"it": "+2 PS per scatto",
+"de": "+2 LP pro Stufe",
+"nl": "+2 HP per stap",
+"ru": "+2 HP за шаг"
+},
+"+1 Force par cran": {
+"en": "+1 Strength per step",
+"ja": "1段階ごとにちから+1",
+"es": "+1 Fuerza por paso",
+"it": "+1 Forza per scatto",
+"de": "+1 Stärke pro Stufe",
+"nl": "+1 Kracht per stap",
+"ru": "+1 к силе за шаг"
+},
+"+1 Esprit par cran": {
+"en": "+1 Spirit per step",
+"ja": "1段階ごとにようりょく+1",
+"es": "+1 Espíritu por paso",
+"it": "+1 Spirito per scatto",
+"de": "+1 Geist pro Stufe",
+"nl": "+1 Geest per stap",
+"ru": "+1 к духу за шаг"
+},
+"+1 Défense par cran": {
+"en": "+1 Defence per step",
+"ja": "1段階ごとにまもり+1",
+"es": "+1 Defensa por paso",
+"it": "+1 Difesa per scatto",
+"de": "+1 Abwehr pro Stufe",
+"nl": "+1 Verdediging per stap",
+"ru": "+1 к защите за шаг"
+},
+"+1 Vitesse par cran": {
+"en": "+1 Speed per step",
+"ja": "1段階ごとにすばやさ+1",
+"es": "+1 Velocidad por paso",
+"it": "+1 Velocità per scatto",
+"de": "+1 Tempo pro Stufe",
+"nl": "+1 Snelheid per stap",
+"ru": "+1 к скорости за шаг"
+},
+"Équilibré": {
+"en": "Balanced",
+"ja": "バランス",
+"es": "Equilibrado",
+"it": "Equilibrato",
+"de": "Ausgeglichen",
+"nl": "Gelijk verdeeld",
+"ru": "Поровну"
+},
+"Tout en PV": {
+"en": "All HP",
+"ja": "HPに全振り",
+"es": "Todo en PV",
+"it": "Tutto in PS",
+"de": "Alles in LP",
+"nl": "Alles in HP",
+"ru": "Всё в HP"
+},
+"Tout en Force": {
+"en": "All Strength",
+"ja": "ちからに全振り",
+"es": "Todo en Fuerza",
+"it": "Tutto in Forza",
+"de": "Alles in Stärke",
+"nl": "Alles in Kracht",
+"ru": "Всё в силу"
+},
+"Tout en Esprit": {
+"en": "All Spirit",
+"ja": "ようりょくに全振り",
+"es": "Todo en Espíritu",
+"it": "Tutto in Spirito",
+"de": "Alles in Geist",
+"nl": "Alles in Geest",
+"ru": "Всё в дух"
+},
+"Tout en Défense": {
+"en": "All Defence",
+"ja": "まもりに全振り",
+"es": "Todo en Defensa",
+"it": "Tutto in Difesa",
+"de": "Alles in Abwehr",
+"nl": "Alles in Verdediging",
+"ru": "Всё в защиту"
+},
+"Tout en Vitesse": {
+"en": "All Speed",
+"ja": "すばやさに全振り",
+"es": "Todo en Velocidad",
+"it": "Tutto in Velocità",
+"de": "Alles in Tempo",
+"nl": "Alles in Snelheid",
+"ru": "Всё в скорость"
+},
+"%d Yo-kai inscrit(s) au Médaillium.": {
+"en": "%d Yo-kai registered in the Medallium.",
+"ja": "%d体を妖怪大辞典に登録しました。",
+"es": "%d Yo-kai registrado(s) en el Medálium.",
+"it": "%d Yo-kai registrati nel Medaglium.",
+"de": "%d Yo-kai ins Medaillium eingetragen.",
+"nl": "%d Yo-kai in het Medallium gezet.",
+"ru": "Внесено в Медаллиум: %d."
+},
+"%d Yo-kai inscrit(s) au Médaillium": {
+"en": "%d Yo-kai registered in the Medallium",
+"ja": "%d体を妖怪大辞典に登録しました",
+"es": "%d Yo-kai registrado(s) en el Medálium",
+"it": "%d Yo-kai registrati nel Medaglium",
+"de": "%d Yo-kai ins Medaillium eingetragen",
+"nl": "%d Yo-kai in het Medallium gezet",
+"ru": "Внесено в Медаллиум: %d"
+},
+"Tous les Yo-kai de la boîte sont déjà au Médaillium.": {
+"en": "All the Yo-kai in the box are already in the Medallium.",
+"ja": "ボックスの妖怪はすべて登録済みです。",
+"es": "Todos los Yo-kai de la caja ya están en el Medálium.",
+"it": "Tutti gli Yo-kai del box sono già nel Medaglium.",
+"de": "Alle Yo-kai der Box stehen schon im Medaillium.",
+"nl": "Alle Yo-kai in de box staan al in het Medallium.",
+"ru": "Все ёкаи из ящика уже есть в Медаллиуме."
+},
+"Version de %s : %s -> %s (icône EF = Esprits farceurs, FB = Fantômes bouffis).": {
+"en": "Version of %s: %s -> %s (EF = Bony Spirits, FB = Fleshy Souls).",
+"ja": "%s のバージョン：%s -> %s（EF = 元祖、FB = 本家）。",
+"es": "Versión de %s: %s -> %s (EF = Fantasqueletos, FB = Carnánimas).",
+"it": "Versione di %s: %s -> %s (EF = Spiritossi, FB = Polpanime).",
+"de": "Version von %s: %s -> %s (EF = Bony Spirits, FB = Fleshy Souls).",
+"nl": "Versie van %s: %s -> %s (EF = Bony Spirits, FB = Fleshy Souls).",
+"ru": "Версия %s: %s -> %s (EF = Bony Spirits, FB = Fleshy Souls)."
+},
+"head.yw chargé : ": {
+"en": "head.yw loaded: ",
+"ja": "head.yw を読み込みました：",
+"es": "head.yw cargado: ",
+"it": "head.yw caricato: ",
+"de": "head.yw geladen: ",
+"nl": "head.yw geladen: ",
+"ru": "head.yw загружен: "
+},
+"Charge d'abord la sauvegarde ET le head.yw.": {
+"en": "Load the save AND the head.yw first.",
+"ja": "先にセーブデータと head.yw の両方を読み込んでください。",
+"es": "Carga antes la partida Y el head.yw.",
+"it": "Carica prima il salvataggio E il file head.yw.",
+"de": "Lade zuerst den Spielstand UND die head.yw.",
+"nl": "Laad eerst de save EN de head.yw.",
+"ru": "Сначала загрузите и сохранение, И head.yw."
+},
+"Charge d'abord un head.yw.": {
+"en": "Load a head.yw first.",
+"ja": "先に head.yw を読み込んでください。",
+"es": "Carga antes un head.yw.",
+"it": "Carica prima un head.yw.",
+"de": "Lade zuerst eine head.yw.",
+"nl": "Laad eerst een head.yw.",
+"ru": "Сначала загрузите head.yw."
+},
+"Yo-kai Watch 3 détecté : ouvert dans sa propre fenêtre.": {
+"en": "Yo-kai Watch 3 detected: opened in its own window.",
+"ja": "妖怪ウォッチ3を検出しました。専用ウィンドウで開きました。",
+"es": "Yo-kai Watch 3 detectado: abierto en su propia ventana.",
+"it": "Rilevato Yo-kai Watch 3: aperto in una finestra propria.",
+"de": "Yo-kai Watch 3 erkannt: in eigenem Fenster geöffnet.",
+"nl": "Yo-kai Watch 3 herkend: geopend in een eigen venster.",
+"ru": "Обнаружена Yo-kai Watch 3: открыто в отдельном окне."
+},
+"Yo-kai Watch 1 détecté : ouvert dans sa propre fenêtre.": {
+"en": "Yo-kai Watch 1 detected: opened in its own window.",
+"ja": "妖怪ウォッチを検出しました。専用ウィンドウで開きました。",
+"es": "Yo-kai Watch 1 detectado: abierto en su propia ventana.",
+"it": "Rilevato Yo-kai Watch 1: aperto in una finestra propria.",
+"de": "Yo-kai Watch 1 erkannt: in eigenem Fenster geöffnet.",
+"nl": "Yo-kai Watch 1 herkend: geopend in een eigen venster.",
+"ru": "Обнаружена Yo-kai Watch 1: открыто в отдельном окне."
+},
+"Ouverture": {
+"en": "Opening",
+"ja": "開く",
+"es": "Abrir",
+"it": "Apertura",
+"de": "Öffnen",
+"nl": "Openen",
+"ru": "Открытие"
+},
+"Sauvegarde chargée : ": {
+"en": "Save loaded: ",
+"ja": "セーブデータを読み込みました：",
+"es": "Partida cargada: ",
+"it": "Salvataggio caricato: ",
+"de": "Spielstand geladen: ",
+"nl": "Save geladen: ",
+"ru": "Сохранение загружено: "
+},
+"Émulateur lancé.": {
+"en": "Emulator started.",
+"ja": "エミュレーターを起動しました。",
+"es": "Emulador iniciado.",
+"it": "Emulatore avviato.",
+"de": "Emulator gestartet.",
+"nl": "Emulator gestart.",
+"ru": "Эмулятор запущен."
+},
+"Langue des noms : %s": {
+"en": "Name language: %s",
+"ja": "名前の言語：%s",
+"es": "Idioma de los nombres: %s",
+"it": "Lingua dei nomi: %s",
+"de": "Sprache der Namen: %s",
+"nl": "Taal van de namen: %s",
+"ru": "Язык названий: %s"
+},
+"Langue des noms :": {
+"en": "Name language:",
+"ja": "名前の言語：",
+"es": "Idioma de los nombres:",
+"it": "Lingua dei nomi:",
+"de": "Sprache der Namen:",
+"nl": "Taal van de namen:",
+"ru": "Язык названий:"
+},
+"Langue des noms": {
+"en": "Name language",
+"ja": "名前の言語",
+"es": "Idioma de los nombres",
+"it": "Lingua dei nomi",
+"de": "Sprache der Namen",
+"nl": "Taal van de namen",
+"ru": "Язык названий"
+},
+"Langue de l'application": {
+"en": "Application language",
+"ja": "アプリの言語",
+"es": "Idioma de la aplicación",
+"it": "Lingua dell'applicazione",
+"de": "Sprache des Programms",
+"nl": "Taal van het programma",
+"ru": "Язык программы"
+},
+"Changer la langue ferme les sauvegardes ouvertes. Les modifications non enregistrées seront perdues. Continuer ?": {
+"en": "Changing the language closes the open saves. Unsaved changes will be lost. Continue?",
+"ja": "言語を変更すると、開いているセーブデータが閉じます。保存していない変更は失われます。続けますか？",
+"es": "Al cambiar el idioma se cierran las partidas abiertas. Se perderán los cambios no guardados. ¿Continuar?",
+"it": "Cambiando lingua si chiudono i salvataggi aperti. Le modifiche non salvate andranno perse. Continuare?",
+"de": "Beim Sprachwechsel werden offene Spielstände geschlossen. Nicht gespeicherte Änderungen gehen verloren. Fortfahren?",
+"nl": "Bij het wijzigen van de taal worden open saves gesloten. Niet-opgeslagen wijzigingen gaan verloren. Doorgaan?",
+"ru": "При смене языка открытые сохранения закроются. Несохранённые изменения будут потеряны. Продолжить?"
+},
+"Jeu (Yo-kai Watch 2)": {
+"en": "Game (Yo-kai Watch 2)",
+"ja": "ゲーム（妖怪ウォッチ2）",
+"es": "Juego (Yo-kai Watch 2)",
+"it": "Gioco (Yo-kai Watch 2)",
+"de": "Spiel (Yo-kai Watch 2)",
+"nl": "Spel (Yo-kai Watch 2)",
+"ru": "Игра (Yo-kai Watch 2)"
+},
+"Jeu (Yo-kai Watch 3)": {
+"en": "Game (Yo-kai Watch 3)",
+"ja": "ゲーム（妖怪ウォッチ3）",
+"es": "Juego (Yo-kai Watch 3)",
+"it": "Gioco (Yo-kai Watch 3)",
+"de": "Spiel (Yo-kai Watch 3)",
+"nl": "Spel (Yo-kai Watch 3)",
+"ru": "Игра (Yo-kai Watch 3)"
+},
+"Jeu :": {
+"en": "Game:",
+"ja": "ゲーム：",
+"es": "Juego:",
+"it": "Gioco:",
+"de": "Spiel:",
+"nl": "Spel:",
+"ru": "Игра:"
+},
+"Argent (en €) :": {
+"en": "Money:",
+"ja": "おかね：",
+"es": "Dinero:",
+"it": "Denaro:",
+"de": "Geld:",
+"nl": "Geld:",
+"ru": "Деньги:"
+},
+"Argent (€) :": {
+"en": "Money:",
+"ja": "おかね：",
+"es": "Dinero:",
+"it": "Denaro:",
+"de": "Geld:",
+"nl": "Geld:",
+"ru": "Деньги:"
+},
+"Argent :": {
+"en": "Money:",
+"ja": "おかね：",
+"es": "Dinero:",
+"it": "Denaro:",
+"de": "Geld:",
+"nl": "Geld:",
+"ru": "Деньги:"
+},
+"Argent": {
+"en": "Money",
+"ja": "おかね",
+"es": "Dinero",
+"it": "Denaro",
+"de": "Geld",
+"nl": "Geld",
+"ru": "Деньги"
+},
+"Appliquer": {
+"en": "Apply",
+"ja": "適用",
+"es": "Aplicar",
+"it": "Applica",
+"de": "Übernehmen",
+"nl": "Toepassen",
+"ru": "Применить"
+},
+"Ajout": {
+"en": "Adding",
+"ja": "追加",
+"es": "Añadir",
+"it": "Aggiunta",
+"de": "Hinzufügen",
+"nl": "Toevoegen",
+"ru": "Добавление"
+},
+"Suppression": {
+"en": "Deleting",
+"ja": "削除",
+"es": "Eliminar",
+"it": "Eliminazione",
+"de": "Löschen",
+"nl": "Verwijderen",
+"ru": "Удаление"
+},
+"Yo-kai importé à l'emplacement %d.": {
+"en": "Yo-kai imported to slot %d.",
+"ja": "番号 %d に妖怪を読み込みました。",
+"es": "Yo-kai importado en el lugar %d.",
+"it": "Yo-kai importato al posto %d.",
+"de": "Yo-kai auf Platz %d importiert.",
+"nl": "Yo-kai geïmporteerd op plek %d.",
+"ru": "Ёкай импортирован в ячейку %d."
+},
+"Yo-kai exporté : ": {
+"en": "Yo-kai exported: ",
+"ja": "妖怪を書き出しました：",
+"es": "Yo-kai exportado: ",
+"it": "Yo-kai esportato: ",
+"de": "Yo-kai exportiert: ",
+"nl": "Yo-kai geëxporteerd: ",
+"ru": "Ёкай экспортирован: "
+},
+"Ce Yo-kai n'existe pas dans %s.": {
+"en": "This Yo-kai does not exist in %s.",
+"ja": "この妖怪は %s には登場しません。",
+"es": "Este Yo-kai no existe en %s.",
+"it": "Questo Yo-kai non esiste in %s.",
+"de": "Diesen Yo-kai gibt es in %s nicht.",
+"nl": "Deze Yo-kai bestaat niet in %s.",
+"ru": "Этого ёкая нет в %s."
+},
+"%s ajouté (emplacement %d). Réglages possibles : Statistiques, Personnalité, Version EF/FB.": {
+"en": "%s added (slot %d). You can now set its stats, personality and version.",
+"ja": "%s を追加しました（番号 %d）。ステータス・性格・バージョンを設定できます。",
+"es": "%s añadido (lugar %d). Puedes ajustar sus estadísticas, personalidad y versión.",
+"it": "%s aggiunto (posto %d). Puoi regolare statistiche, personalità e versione.",
+"de": "%s hinzugefügt (Platz %d). Werte, Persönlichkeit und Version lassen sich nun einstellen.",
+"nl": "%s toegevoegd (plek %d). Je kunt nu statistieken, persoonlijkheid en versie instellen.",
+"ru": "%s: добавлен (ячейка %d). Можно настроить характеристики, характер и версию."
+},
+"Résumé affiché à l'écran de choix de sauvegarde : les 6 Yo-kai de l'équipe.\nLe jeu le réécrit à chaque sauvegarde en jeu ; ici tu peux le mettre à jour sans sauvegarder.": {
+"en": "Summary shown on the save selection screen: the 6 Yo-kai of the team.\nThe game rewrites it every time you save in game; here you can update it without that.",
+"ja": "セーブ選択画面に表示されるチームの妖怪6体です。\nゲーム内で保存するたびに更新されますが、ここで直接変更できます。",
+"es": "Resumen de la pantalla de selección de partida: los 6 Yo-kai del equipo.\nEl juego lo reescribe al guardar; aquí puedes actualizarlo sin guardar en el juego.",
+"it": "Riepilogo mostrato nella scelta del salvataggio: i 6 Yo-kai della squadra.\nIl gioco lo riscrive a ogni salvataggio; qui puoi aggiornarlo senza salvare nel gioco.",
+"de": "Übersicht in der Spielstandauswahl: die 6 Yo-kai des Teams.\nDas Spiel schreibt sie bei jedem Speichern neu; hier kannst du sie direkt ändern.",
+"nl": "Overzicht in het keuzescherm voor saves: de 6 Yo-kai van het team.\nHet spel herschrijft dit bij elke save; hier kun je het direct bijwerken.",
+"ru": "Сводка на экране выбора сохранения: 6 ёкаев команды.\nИгра обновляет её при каждом сохранении; здесь её можно изменить напрямую."
+},
+"Fichier head.yw :": {
+"en": "head.yw file:",
+"ja": "head.yw ファイル：",
+"es": "Archivo head.yw:",
+"it": "File head.yw:",
+"de": "Datei head.yw:",
+"nl": "Bestand head.yw:",
+"ru": "Файл head.yw:"
+},
+"Parcourir…": {
+"en": "Browse…",
+"ja": "参照…",
+"es": "Examinar…",
+"it": "Sfoglia…",
+"de": "Durchsuchen…",
+"nl": "Bladeren…",
+"ru": "Обзор…"
+},
+"Enregistré : %s (sauvegarde de secours créée à côté).": {
+"en": "Saved: %s (backup created next to it).",
+"ja": "保存しました：%s（同じ場所にバックアップを作成）。",
+"es": "Guardado: %s (copia de seguridad creada al lado).",
+"it": "Salvato: %s (copia di sicurezza creata accanto).",
+"de": "Gespeichert: %s (Sicherung daneben erstellt).",
+"nl": "Opgeslagen: %s (reservekopie ernaast gemaakt).",
+"ru": "Сохранено: %s (рядом создана резервная копия)."
+},
+"Enregistré : %s (copie de secours .bak créée à côté).": {
+"en": "Saved: %s (.bak backup created next to it).",
+"ja": "保存しました：%s（同じ場所に .bak を作成）。",
+"es": "Guardado: %s (copia .bak creada al lado).",
+"it": "Salvato: %s (copia .bak creata accanto).",
+"de": "Gespeichert: %s (.bak-Sicherung daneben erstellt).",
+"nl": "Opgeslagen: %s (.bak-reservekopie ernaast gemaakt).",
+"ru": "Сохранено: %s (рядом создана копия .bak)."
+},
+"Enregistré : %s (copies de secours .bak de game1.yw et head.yw créées à côté).": {
+"en": "Saved: %s (.bak backups of game1.yw and head.yw created next to it).",
+"ja": "保存しました：%s（game1.yw と head.yw の .bak を作成）。",
+"es": "Guardado: %s (copias .bak de game1.yw y head.yw creadas al lado).",
+"it": "Salvato: %s (copie .bak di game1.yw e head.yw create accanto).",
+"de": "Gespeichert: %s (.bak-Sicherungen von game1.yw und head.yw daneben erstellt).",
+"nl": "Opgeslagen: %s (.bak-kopieën van game1.yw en head.yw ernaast gemaakt).",
+"ru": "Сохранено: %s (рядом созданы копии .bak файлов game1.yw и head.yw)."
+},
+"Charger head.yw": {
+"en": "Load head.yw",
+"ja": "head.yw を読み込む",
+"es": "Cargar head.yw",
+"it": "Carica head.yw",
+"de": "head.yw laden",
+"nl": "head.yw laden",
+"ru": "Загрузить head.yw"
+},
+"Synchroniser avec la boîte": {
+"en": "Sync with the box",
+"ja": "ボックスに合わせる",
+"es": "Sincronizar con la caja",
+"it": "Sincronizza con il box",
+"de": "Mit der Box abgleichen",
+"nl": "Gelijkzetten met de box",
+"ru": "Синхронизировать с ящиком"
+},
+"Enregistrer head.yw": {
+"en": "Save head.yw",
+"ja": "head.yw を保存",
+"es": "Guardar head.yw",
+"it": "Salva head.yw",
+"de": "head.yw speichern",
+"nl": "head.yw opslaan",
+"ru": "Сохранить head.yw"
+},
+"Enregistrement": {
+"en": "Saving",
+"ja": "保存",
+"es": "Guardar",
+"it": "Salvataggio",
+"de": "Speichern",
+"nl": "Opslaan",
+"ru": "Сохранение"
+},
+"Émulateur": {
+"en": "Emulator",
+"ja": "エミュレーター",
+"es": "Emulador",
+"it": "Emulatore",
+"de": "Emulator",
+"nl": "Emulator",
+"ru": "Эмулятор"
+},
+"Ouvrir": {
+"en": "Open",
+"ja": "開く",
+"es": "Abrir",
+"it": "Apri",
+"de": "Öffnen",
+"nl": "Openen",
+"ru": "Открыть"
+},
+"Ouvrir…": {
+"en": "Open…",
+"ja": "開く…",
+"es": "Abrir…",
+"it": "Apri…",
+"de": "Öffnen…",
+"nl": "Openen…",
+"ru": "Открыть…"
+},
+"Enregistrer": {
+"en": "Save",
+"ja": "保存",
+"es": "Guardar",
+"it": "Salva",
+"de": "Speichern",
+"nl": "Opslaan",
+"ru": "Сохранить"
+},
+"Lancer l'émulateur": {
+"en": "Start the emulator",
+"ja": "エミュレーターを起動",
+"es": "Iniciar el emulador",
+"it": "Avvia l'emulatore",
+"de": "Emulator starten",
+"nl": "Emulator starten",
+"ru": "Запустить эмулятор"
+},
+"Choisir": {
+"en": "Choose",
+"ja": "選択",
+"es": "Elegir",
+"it": "Scegli",
+"de": "Auswählen",
+"nl": "Kiezen",
+"ru": "Выбрать"
+},
+"Répartis les points de bonus de ce Yo-kai": {
+"en": "Distribute this Yo-kai's bonus points",
+"ja": "この妖怪のボーナスポイントを振り分ける",
+"es": "Reparte los puntos extra de este Yo-kai",
+"it": "Distribuisci i punti bonus di questo Yo-kai",
+"de": "Verteile die Bonuspunkte dieses Yo-kai",
+"nl": "Verdeel de bonuspunten van deze Yo-kai",
+"ru": "Распределите бонусные очки этого ёкая"
+},
+"Points utilisés : %g / %d      Restants : %g": {
+"en": "Points used: %g / %d      Left: %g",
+"ja": "使用ポイント：%g / %d      残り：%g",
+"es": "Puntos usados: %g / %d      Restantes: %g",
+"it": "Punti usati: %g / %d      Rimasti: %g",
+"de": "Punkte benutzt: %g / %d      Übrig: %g",
+"nl": "Punten gebruikt: %g / %d      Over: %g",
+"ru": "Использовано очков: %g / %d      Осталось: %g"
+},
+"Répartitions rapides :": {
+"en": "Quick presets:",
+"ja": "かんたん設定：",
+"es": "Repartos rápidos:",
+"it": "Distribuzioni rapide:",
+"de": "Schnellverteilung:",
+"nl": "Snelle verdelingen:",
+"ru": "Быстрое распределение:"
+},
+"Annuler": {
+"en": "Cancel",
+"ja": "キャンセル",
+"es": "Cancelar",
+"it": "Annulla",
+"de": "Abbrechen",
+"nl": "Annuleren",
+"ru": "Отмена"
+},
+"Entre des nombres entiers.": {
+"en": "Enter whole numbers.",
+"ja": "整数を入力してください。",
+"es": "Escribe números enteros.",
+"it": "Inserisci numeri interi.",
+"de": "Gib ganze Zahlen ein.",
+"nl": "Voer hele getallen in.",
+"ru": "Введите целые числа."
+},
+"Fermer": {
+"en": "Close",
+"ja": "閉じる",
+"es": "Cerrar",
+"it": "Chiudi",
+"de": "Schließen",
+"nl": "Sluiten",
+"ru": "Закрыть"
+},
+"Niveau de l'attaque, de la technique et de l'âme suprême (les étoiles de l'écran 2/2 des statistiques).\nVérifié en jeu : le niveau 1 -> 2 de l'attaque change sa puissance (20x3 -> 22x3). Dans le jeu on observe des niveaux de 1 à 6.\nCompteur : utilisations restantes avant le niveau suivant (laisse-le tel quel si tu hésites).": {
+"en": "Level of the attack, technique and Soultimate (the stars on stats screen 2/2).\nChecked in game: attack level 1 -> 2 changes its power (20x3 -> 22x3). Levels 1 to 6 are seen in game.\nCounter: uses left before the next level (leave it as it is if unsure).",
+"ja": "こうげき・ようじゅつ・必殺技のレベル（ステータス画面 2/2 の星）。\nゲーム内で確認済み：こうげきがレベル1から2になると威力が変わります (20x3 -> 22x3)。ゲーム内では1〜6が見られます。\nカウンター：次のレベルまでの残り使用回数（わからない場合はそのままに）。",
+"es": "Nivel del ataque, la técnica y el Animáximum (las estrellas de la pantalla 2/2).\nComprobado en el juego: el nivel 1 -> 2 del ataque cambia su potencia (20x3 -> 22x3). En el juego se ven niveles de 1 a 6.\nContador: usos que faltan para el siguiente nivel (déjalo igual si dudas).",
+"it": "Livello di attacco, tecnica ed Energimax (le stelle della schermata 2/2).\nVerificato nel gioco: il livello 1 -> 2 dell'attacco ne cambia la potenza (20x3 -> 22x3). Nel gioco si vedono livelli da 1 a 6.\nContatore: usi rimasti prima del livello successivo (nel dubbio lascialo com'è).",
+"de": "Level von Angriff, Technik und Ultiseel (die Sterne auf Werteseite 2/2).\nIm Spiel geprüft: Angriffslevel 1 -> 2 ändert die Stärke (20x3 -> 22x3). Im Spiel kommen Level 1 bis 6 vor.\nZähler: verbleibende Einsätze bis zum nächsten Level (im Zweifel nicht ändern).",
+"nl": "Level van de aanval, techniek en Soultimate (de sterren op statistiekscherm 2/2).\nIn het spel gecontroleerd: aanvalslevel 1 -> 2 verandert de kracht (20x3 -> 22x3). In het spel zie je levels 1 tot 6.\nTeller: resterend gebruik tot het volgende level (laat zo bij twijfel).",
+"ru": "Уровень атаки, техники и Soultimate (звёзды на экране характеристик 2/2).\nПроверено в игре: уровень атаки 1 -> 2 меняет её силу (20x3 -> 22x3). В игре встречаются уровни от 1 до 6.\nСчётчик: сколько применений осталось до следующего уровня (если не уверены, не меняйте)."
+},
+"Compteur": {
+"en": "Counter",
+"ja": "カウンター",
+"es": "Contador",
+"it": "Contatore",
+"de": "Zähler",
+"nl": "Teller",
+"ru": "Счётчик"
+},
+"1er mot (Ferme, Détendu, Frivole, Distrait, Maladroit)": {
+"en": "First word",
+"ja": "1つ目の性格",
+"es": "Primera palabra",
+"it": "Prima parola",
+"de": "Erstes Wort",
+"nl": "Eerste woord",
+"ru": "Первое слово"
+},
+"2e mot (comme les objets « Rend le Yo-kai … »)": {
+"en": "Second word",
+"ja": "2つ目の性格",
+"es": "Segunda palabra",
+"it": "Seconda parola",
+"de": "Zweites Wort",
+"nl": "Tweede woord",
+"ru": "Второе слово"
+},
+"Retirer aussi %s du Médaillium ?\n(Le jeu, lui, garde les Yo-kai déjà obtenus.)": {
+"en": "Also remove %s from the Medallium?\n(The game itself keeps Yo-kai you have already had.)",
+"ja": "%s を妖怪大辞典からも消しますか？\n（ゲームでは、一度入手した妖怪は登録されたままです。）",
+"es": "¿Quitar también a %s del Medálium?\n(El juego conserva los Yo-kai ya conseguidos.)",
+"it": "Togliere %s anche dal Medaglium?\n(Il gioco mantiene gli Yo-kai già ottenuti.)",
+"de": "%s auch aus dem Medaillium entfernen?\n(Das Spiel selbst behält bereits erhaltene Yo-kai.)",
+"nl": "%s ook uit het Medallium halen?\n(Het spel zelf bewaart Yo-kai die je al had.)",
+"ru": "Удалить %s и из Медаллиума?\n(Сама игра хранит уже полученных ёкаев.)"
+},
+"Chaque Yo-kai a %d points à distribuer (les PV coûtent 2 fois moins : 1 point = 2 crans de PV).\nSi on dépasse, le jeu recalcule tout : la fenêtre t'empêche donc de dépasser. Les PV actuels se règlent avec « Niveau / PV… ».": {
+"en": "Each Yo-kai has %d points to distribute (HP cost half: 1 point = 2 HP steps).\nGoing over makes the game recalculate everything, so this window stops you. Current HP are set with “Level / HP…”.",
+"ja": "各妖怪は %d ポイントを振り分けられます（HPは半分のコスト：1ポイントで2段階）。\n超えるとゲームがすべて計算し直すため、超えられないようになっています。現在のHPは「レベル / HP…」で設定します。",
+"es": "Cada Yo-kai tiene %d puntos para repartir (los PV cuestan la mitad: 1 punto = 2 pasos de PV).\nSi te pasas, el juego recalcula todo, así que la ventana lo impide. Los PV actuales se ajustan en «Nivel / PV…».",
+"it": "Ogni Yo-kai ha %d punti da distribuire (i PS costano la metà: 1 punto = 2 scatti di PS).\nSe li superi il gioco ricalcola tutto, quindi la finestra lo impedisce. I PS attuali si regolano con «Livello / PS…».",
+"de": "Jeder Yo-kai hat %d Punkte zu verteilen (LP kosten die Hälfte: 1 Punkt = 2 LP-Stufen).\nBei Überschreitung berechnet das Spiel alles neu, daher verhindert das Fenster es. Aktuelle LP stellst du unter „Level / LP…“ ein.",
+"nl": "Elke Yo-kai heeft %d punten te verdelen (HP kost de helft: 1 punt = 2 HP-stappen).\nBij te veel punten herberekent het spel alles, dus dit venster voorkomt dat. De huidige HP stel je in met 'Level / HP…'.",
+"ru": "У каждого ёкая %d очков для распределения (HP стоят вдвое дешевле: 1 очко = 2 шага HP).\nПри превышении игра пересчитает всё, поэтому окно этого не позволит. Текущие HP меняются в «Уровень / HP…»."
+},
+"coûte %g pt%s   (%s)": {
+"en": "costs %g pt%s   (%s)",
+"ja": "%gポイント%.0s   (%s)",
+"es": "cuesta %g pt%s   (%s)",
+"it": "costa %g pt%.0s   (%s)",
+"de": "kostet %g Pkt.%.0s   (%s)",
+"nl": "kost %g pt%.0s   (%s)",
+"ru": "стоит %g оч.%.0s   (%s)"
+},
+"Place %d %s": {
+"en": "Place %d %s",
+"ja": "%d番目 %s",
+"es": "Lugar %d %s",
+"it": "Posto %d %s",
+"de": "Platz %d %s",
+"nl": "Plek %d %s",
+"ru": "Место %d %s"
+},
+"(devant)": {
+"en": "(front)",
+"ja": "（前列）",
+"es": "(delante)",
+"it": "(davanti)",
+"de": "(vorne)",
+"nl": "(voor)",
+"ru": "(впереди)"
+},
+"(derrière)": {
+"en": "(back)",
+"ja": "（後列）",
+"es": "(detrás)",
+"it": "(dietro)",
+"de": "(hinten)",
+"nl": "(achter)",
+"ru": "(сзади)"
+},
+"(vide)": {
+"en": "(empty)",
+"ja": "（空き）",
+"es": "(vacío)",
+"it": "(vuoto)",
+"de": "(leer)",
+"nl": "(leeg)",
+"ru": "(пусто)"
+},
+"Sauvegarde": {
+"en": "Save file",
+"ja": "セーブデータ",
+"es": "Partida",
+"it": "Salvataggio",
+"de": "Spielstand",
+"nl": "Save",
+"ru": "Сохранение"
+},
+"Tous": {
+"en": "All",
+"ja": "すべて",
+"es": "Todos",
+"it": "Tutti",
+"de": "Alle",
+"nl": "Alle",
+"ru": "Все"
+},
+"un Yo-kai": {
+"en": "a Yo-kai",
+"ja": "妖怪",
+"es": "un Yo-kai",
+"it": "uno Yo-kai",
+"de": "einen Yo-kai",
+"nl": "een Yo-kai",
+"ru": "ёкая"
+},
+"un objet": {
+"en": "an item",
+"ja": "アイテム",
+"es": "un objeto",
+"it": "un oggetto",
+"de": "einen Gegenstand",
+"nl": "een voorwerp",
+"ru": "предмет"
+},
+"un équipement": {
+"en": "an equipment item",
+"ja": "そうび",
+"es": "un equipamiento",
+"it": "un equipaggiamento",
+"de": "ein Ausrüstungsteil",
+"nl": "een uitrustingsstuk",
+"ru": "снаряжение"
+},
+"Choisis d'abord %s dans la liste.": {
+"en": "First select %s in the list.",
+"ja": "先にリストから%sを選んでください。",
+"es": "Elige antes %s en la lista.",
+"it": "Scegli prima %s nell'elenco.",
+"de": "Wähle zuerst %s in der Liste aus.",
+"nl": "Kies eerst %s in de lijst.",
+"ru": "Сначала выберите %s в списке."
+},
+"Sélection": {
+"en": "Selection",
+"ja": "選択",
+"es": "Selección",
+"it": "Selezione",
+"de": "Auswahl",
+"nl": "Selectie",
+"ru": "Выбор"
+},
+"Atq / Tech / Âme": {
+"en": "Atk / Tech / Soul",
+"ja": "こうげき / ようじゅつ / 必殺",
+"es": "Atq / Téc / Ani",
+"it": "Att / Tec / Ene",
+"de": "Ang / Tec / Ult",
+"nl": "Aanv / Tech / Soul",
+"ru": "Атк / Тех / Soul"
+},
+"Attaque / Technique / Âmultime": {
+"en": "Attack / Technique / Soultimate",
+"ja": "こうげき / ようじゅつ / 必殺技",
+"es": "Ataque / Técnica / Animáximum",
+"it": "Attacco / Tecnica / Energimax",
+"de": "Angriff / Technik / Ultiseel",
+"nl": "Aanval / Techniek / Soultimate",
+"ru": "Атака / Техника / Soultimate"
+},
+"Naissance (PV FOR ESP DÉF VIT)": {
+"en": "HP STR SPR DEF SPD",
+"ja": "HP/ち/よ/ま/す",
+"es": "PV FUE ESP DEF VEL",
+"it": "PS FOR SPIR DIF VEL",
+"de": "LP STK GST ABW TMP",
+"nl": "HP KRA GEE VER SNE",
+"ru": "HP СИЛ ДУХ ЗАЩ СКО"
+},
+"Catégorie": {
+"en": "Category",
+"ja": "種類",
+"es": "Categoría",
+"it": "Categoria",
+"de": "Kategorie",
+"nl": "Categorie",
+"ru": "Категория"
+},
+"Modifications": {
+"en": "Changes",
+"ja": "変更",
+"es": "Cambios",
+"it": "Modifiche",
+"de": "Änderungen",
+"nl": "Wijzigingen",
+"ru": "Изменения"
+},
+"Des modifications ne sont pas enregistrées. Continuer sans enregistrer ?": {
+"en": "Some changes are not saved. Continue without saving?",
+"ja": "保存していない変更があります。保存せずに続けますか？",
+"es": "Hay cambios sin guardar. ¿Continuar sin guardar?",
+"it": "Ci sono modifiche non salvate. Continuare senza salvare?",
+"de": "Es gibt nicht gespeicherte Änderungen. Ohne Speichern fortfahren?",
+"nl": "Er zijn niet-opgeslagen wijzigingen. Doorgaan zonder opslaan?",
+"ru": "Есть несохранённые изменения. Продолжить без сохранения?"
+},
+"%s ajouté": {
+"en": "%s added",
+"ja": "%s を追加しました",
+"es": "%s añadido",
+"it": "%s aggiunto",
+"de": "%s hinzugefügt",
+"nl": "%s toegevoegd",
+"ru": "Добавлено: %s"
+},
+"%s supprimé": {
+"en": "%s deleted",
+"ja": "%s を削除しました",
+"es": "%s eliminado",
+"it": "%s eliminato",
+"de": "%s gelöscht",
+"nl": "%s verwijderd",
+"ru": "Удалено: %s"
+},
+"%s modifié": {
+"en": "%s changed",
+"ja": "%s を変更しました",
+"es": "%s modificado",
+"it": "%s modificato",
+"de": "%s geändert",
+"nl": "%s gewijzigd",
+"ru": "Изменено: %s"
+},
+"Supprimer %s de la boîte ?": {
+"en": "Delete %s from the box?",
+"ja": "ボックスから %s を削除しますか？",
+"es": "¿Eliminar a %s de la caja?",
+"it": "Eliminare %s dal box?",
+"de": "%s aus der Box löschen?",
+"nl": "%s uit de box verwijderen?",
+"ru": "Удалить %s из ящика?"
+},
+"Supprimer %s de l'inventaire ?": {
+"en": "Delete %s from the inventory?",
+"ja": "もちものから %s を削除しますか？",
+"es": "¿Eliminar %s del inventario?",
+"it": "Eliminare %s dall'inventario?",
+"de": "%s aus dem Inventar löschen?",
+"nl": "%s uit de inventaris verwijderen?",
+"ru": "Удалить %s из инвентаря?"
+},
+"Supprimer %s de la réserve ?": {
+"en": "Delete %s from the storage?",
+"ja": "保管場所から %s を削除しますか？",
+"es": "¿Eliminar %s del almacén?",
+"it": "Eliminare %s dal deposito?",
+"de": "%s aus dem Lager löschen?",
+"nl": "%s uit de opslag verwijderen?",
+"ru": "Удалить %s из хранилища?"
+},
+"Supprimer %s ?\nRetire-le d'abord dans le jeu si un Yo-kai le porte.": {
+"en": "Delete %s?\nIf a Yo-kai is wearing it, take it off in game first.",
+"ja": "%s を削除しますか？\n妖怪がそうびしている場合は、先にゲーム内で外してください。",
+"es": "¿Eliminar %s?\nSi lo lleva un Yo-kai, quítaselo antes en el juego.",
+"it": "Eliminare %s?\nSe lo indossa uno Yo-kai, toglilo prima nel gioco.",
+"de": "%s löschen?\nWenn ein Yo-kai es trägt, lege es zuerst im Spiel ab.",
+"nl": "%s verwijderen?\nAls een Yo-kai het draagt, doe het dan eerst in het spel af.",
+"ru": "Удалить %s?\nЕсли это носит ёкай, сначала снимите предмет в игре."
+},
+"Le 1er mot dépend de l’espèce : il peut seulement devenir plus sérieux.": {
+"en": "The first word depends on the species: it can only become more serious.",
+"ja": "1つ目の性格は妖怪の種類で決まり、よりまじめな方向にだけ変更できます。",
+"es": "La primera palabra depende de la especie: solo puede volverse más seria.",
+"it": "La prima parola dipende dalla specie: può solo diventare più seria.",
+"de": "Das erste Wort hängt von der Art ab: Es kann nur ernster werden.",
+"nl": "Het eerste woord hangt af van de soort: het kan alleen serieuzer worden.",
+"ru": "Первое слово зависит от вида: характер можно сделать только серьёзнее."
+},
+"Niveaux d'attaque (1-9)": {
+"en": "Attack levels (1-9)",
+"ja": "技レベル (1-9)",
+"es": "Niveles de ataque (1-9)",
+"it": "Livelli degli attacchi (1-9)",
+"de": "Angriffslevel (1-9)",
+"nl": "Aanvalslevels (1-9)",
+"ru": "Уровни атак (1-9)"
+},
+"Niveaux d'attaque (1-10)": {
+"en": "Attack levels (1-10)",
+"ja": "技レベル (1-10)",
+"es": "Niveles de ataque (1-10)",
+"it": "Livelli degli attacchi (1-10)",
+"de": "Angriffslevel (1-10)",
+"nl": "Aanvalslevels (1-10)",
+"ru": "Уровни атак (1-10)"
+},
+"Valeurs de naissance (0-10)": {
+"en": "Birth values (0-10)",
+"ja": "生まれつきの値 (0-10)",
+"es": "Valores de nacimiento (0-10)",
+"it": "Valori di nascita (0-10)",
+"de": "Geburtswerte (0-10)",
+"nl": "Geboortewaarden (0-10)",
+"ru": "Врождённые значения (0-10)"
+},
+"Points de bonus (0-100)": {
+"en": "Bonus points (0-100)",
+"ja": "ボーナス (0-100)",
+"es": "Puntos extra (0-100)",
+"it": "Punti bonus (0-100)",
+"de": "Bonuspunkte (0-100)",
+"nl": "Bonuspunten (0-100)",
+"ru": "Бонусные очки (0-100)"
+},
+"Dans le jeu, les valeurs de naissance font toujours 10 au total.\nAu niveau 99, un point vaut environ +5 de stat (+10 pour les PV) sur les deux lignes.": {
+"en": "In the game, birth values always add up to 10.\nAt level 99, one point is worth about +5 (+10 for HP) on both rows.",
+"ja": "ゲームでは、生まれつきの値の合計は必ず10です。\nレベル99では、どちらの行も1ポイントで約+5（HPは+10）になります。",
+"es": "En el juego, los valores de nacimiento siempre suman 10.\nEn el nivel 99, un punto vale unos +5 (+10 en PV) en ambas filas.",
+"it": "Nel gioco i valori di nascita sommano sempre 10.\nAl livello 99 un punto vale circa +5 (+10 per i PS) su entrambe le righe.",
+"de": "Im Spiel ergeben die Geburtswerte immer zusammen 10.\nAuf Level 99 bringt ein Punkt in beiden Zeilen etwa +5 (+10 bei LP).",
+"nl": "In het spel zijn de geboortewaarden samen altijd 10.\nOp level 99 is een punt in beide rijen ongeveer +5 waard (+10 voor HP).",
+"ru": "В игре сумма врождённых значений всегда равна 10.\nНа 99 уровне одно очко даёт около +5 (+10 для HP) в обеих строках."
+},
+"Total des valeurs de naissance : %d": {
+"en": "Birth value total: %d",
+"ja": "生まれつきの値の合計：%d",
+"es": "Total de nacimiento: %d",
+"it": "Totale di nascita: %d",
+"de": "Summe der Geburtswerte: %d",
+"nl": "Totaal geboortewaarden: %d",
+"ru": "Сумма врождённых значений: %d"
+},
+"Total des valeurs de naissance : -": {
+"en": "Birth value total: -",
+"ja": "生まれつきの値の合計：-",
+"es": "Total de nacimiento: -",
+"it": "Totale di nascita: -",
+"de": "Summe der Geburtswerte: -",
+"nl": "Totaal geboortewaarden: -",
+"ru": "Сумма врождённых значений: -"
+},
+"Naissance au maximum": {
+"en": "Max birth values",
+"ja": "生まれつきを最大に",
+"es": "Nacimiento al máximo",
+"it": "Nascita al massimo",
+"de": "Geburtswerte maximal",
+"nl": "Geboortewaarden maximaal",
+"ru": "Врождённые на максимум"
+},
+"Bonus à 0": {
+"en": "Bonus to 0",
+"ja": "ボーナスを0に",
+"es": "Extra a 0",
+"it": "Bonus a 0",
+"de": "Bonus auf 0",
+"nl": "Bonus op 0",
+"ru": "Бонус на 0"
+},
+"Argent : « %s » n’est pas un montant.": {
+"en": "Money: “%s” is not an amount.",
+"ja": "おかね：「%s」は金額ではありません。",
+"es": "Dinero: «%s» no es una cantidad.",
+"it": "Denaro: «%s» non è un importo.",
+"de": "Geld: „%s“ ist kein Betrag.",
+"nl": "Geld: '%s' is geen bedrag.",
+"ru": "Деньги: «%s» не является суммой."
+},
+"« %s » n’est pas un nombre.": {
+"en": "“%s” is not a number.",
+"ja": "「%s」は数字ではありません。",
+"es": "«%s» no es un número.",
+"it": "«%s» non è un numero.",
+"de": "„%s“ ist keine Zahl.",
+"nl": "'%s' is geen getal.",
+"ru": "«%s» не является числом."
+},
+"Épée": {
+"en": "Sword",
+"ja": "剣",
+"es": "Espada",
+"it": "Spada",
+"de": "Schwert",
+"nl": "Zwaard",
+"ru": "Меч"
+},
+"Bouclier": {
+"en": "Shield",
+"ja": "盾",
+"es": "Escudo",
+"it": "Scudo",
+"de": "Schild",
+"nl": "Schild",
+"ru": "Щит"
+},
+"Épées et boucliers": {
+"en": "Swords and shields",
+"ja": "剣と盾",
+"es": "Espadas y escudos",
+"it": "Spade e scudi",
+"de": "Schwerter und Schilde",
+"nl": "Zwaarden en schilden",
+"ru": "Мечи и щиты"
+},
+"Ajouter une épée ou un bouclier": {
+"en": "Add a sword or a shield",
+"ja": "剣か盾を追加",
+"es": "Añadir una espada o un escudo",
+"it": "Aggiungi una spada o uno scudo",
+"de": "Schwert oder Schild hinzufügen",
+"nl": "Zwaard of schild toevoegen",
+"ru": "Добавить меч или щит"
+},
+"Type": {
+"en": "Type",
+"ja": "種類",
+"es": "Tipo",
+"it": "Tipo",
+"de": "Typ",
+"nl": "Type",
+"ru": "Тип"
+},
+"Attaque / Défense": {
+"en": "Attack / Defence",
+"ja": "攻撃 / 防御",
+"es": "Ataque / Defensa",
+"it": "Attacco / Difesa",
+"de": "Angriff / Abwehr",
+"nl": "Aanval / Verdediging",
+"ru": "Атака / Защита"
+},
+"Réserve du mode Blasters. Visible en jeu une fois ce mode débloqué dans l'histoire.": {
+"en": "Blasters mode storage. Visible in game once this mode is unlocked in the story.",
+"ja": "バスターズモードの保管場所です。ストーリーでモードが解放されるとゲーム内で表示されます。",
+"es": "Almacén del modo Blasters. Se ve en el juego cuando la historia desbloquea el modo.",
+"it": "Deposito della modalità Blasters. Visibile nel gioco quando la storia sblocca la modalità.",
+"de": "Lager des Blasters-Modus. Im Spiel sichtbar, sobald die Geschichte den Modus freischaltet.",
+"nl": "Opslag van de Blasters-modus. Zichtbaar in het spel zodra het verhaal deze modus ontgrendelt.",
+"ru": "Хранилище режима Blasters. Видно в игре, когда режим откроется по сюжету."
+},
+"Points de stats": {
+"en": "Stat points",
+"ja": "ステータスポイント",
+"es": "Puntos de estadística",
+"it": "Punti statistica",
+"de": "Wertepunkte",
+"nl": "Statistiekpunten",
+"ru": "Очки характеристик"
+},
+"Total : %g / 40. Les PV comptent pour moitié. Au niveau 99, un point = +1.": {
+"en": "Total: %g / 40. HP count for half. At level 99, one point = +1.",
+"ja": "合計：%g / 40。HPは半分で計算。レベル99では1ポイントで+1。",
+"es": "Total: %g / 40. Los PV cuentan la mitad. En el nivel 99, un punto = +1.",
+"it": "Totale: %g / 40. I PS valgono metà. Al livello 99, un punto = +1.",
+"de": "Summe: %g / 40. LP zählen halb. Auf Level 99 ist ein Punkt = +1.",
+"nl": "Totaal: %g / 40. HP telt voor de helft. Op level 99 is een punt +1.",
+"ru": "Всего: %g / 40. HP считаются за половину. На 99 уровне одно очко = +1."
+},
+"Total : -": {
+"en": "Total: -",
+"ja": "合計：-",
+"es": "Total: -",
+"it": "Totale: -",
+"de": "Summe: -",
+"nl": "Totaal: -",
+"ru": "Всего: -"
+},
+"Certains objets importants sont liés à l'histoire ou à une quête.\nEn ajouter un ne fait pas avancer la quête, et peut la perturber.\n\nAjouter %s ?": {
+"en": "Some key items are tied to the story or to a quest.\nAdding one does not advance the quest, and may disrupt it.\n\nAdd %s?",
+"ja": "だいじなものには、ストーリーやクエストに関係するものがあります。\n追加してもクエストは進まず、影響が出ることがあります。\n\n%s を追加しますか？",
+"es": "Algunos objetos importantes están ligados a la historia o a una misión.\nAñadir uno no hace avanzar la misión y puede alterarla.\n\n¿Añadir %s?",
+"it": "Alcuni oggetti importanti sono legati alla storia o a una missione.\nAggiungerne uno non fa avanzare la missione e può disturbarla.\n\nAggiungere %s?",
+"de": "Manche wichtigen Gegenstände gehören zur Geschichte oder zu einer Aufgabe.\nEinen hinzuzufügen bringt die Aufgabe nicht voran und kann sie stören.\n\n%s hinzufügen?",
+"nl": "Sommige belangrijke voorwerpen horen bij het verhaal of een missie.\nEr een toevoegen brengt de missie niet verder en kan haar verstoren.\n\n%s toevoegen?",
+"ru": "Некоторые важные предметы связаны с сюжетом или заданием.\nДобавление предмета не продвинет задание и может ему помешать.\n\nДобавить %s?"
+},
+"Supprimer un objet important peut bloquer l'histoire ou une quête.\n\nSupprimer %s ?": {
+"en": "Deleting a key item can block the story or a quest.\n\nDelete %s?",
+"ja": "だいじなものを削除すると、ストーリーやクエストが進まなくなることがあります。\n\n%s を削除しますか？",
+"es": "Eliminar un objeto importante puede bloquear la historia o una misión.\n\n¿Eliminar %s?",
+"it": "Eliminare un oggetto importante può bloccare la storia o una missione.\n\nEliminare %s?",
+"de": "Das Löschen eines wichtigen Gegenstands kann die Geschichte oder eine Aufgabe blockieren.\n\n%s löschen?",
+"nl": "Een belangrijk voorwerp verwijderen kan het verhaal of een missie blokkeren.\n\n%s verwijderen?",
+"ru": "Удаление важного предмета может заблокировать сюжет или задание.\n\nУдалить %s?"
+},
+"Ce Yo-kai ne peut pas avoir ce mot : le jeu permet seulement de le rendre plus sérieux.": {
+"en": "This Yo-kai cannot have this word: the game only lets it become more serious.",
+"ja": "この妖怪はこの性格にできません。よりまじめな方向にだけ変更できます。",
+"es": "Este Yo-kai no puede tener esa palabra: solo puede volverse más serio.",
+"it": "Questo Yo-kai non può avere questa parola: può solo diventare più serio.",
+"de": "Dieser Yo-kai kann dieses Wort nicht haben: Er kann nur ernster werden.",
+"nl": "Deze Yo-kai kan dit woord niet hebben: hij kan alleen serieuzer worden.",
+"ru": "Этот ёкай не может иметь такое слово: характер можно сделать только серьёзнее."
+},
+"Ce Yo-kai accepte seulement : ": {
+"en": "This Yo-kai only accepts: ",
+"ja": "この妖怪に設定できるのは：",
+"es": "Este Yo-kai solo acepta: ",
+"it": "Questo Yo-kai accetta solo: ",
+"de": "Dieser Yo-kai akzeptiert nur: ",
+"nl": "Deze Yo-kai accepteert alleen: ",
+"ru": "Этому ёкаю подходят только: "
+},
+"Il faut aussi le head.yw de la même sauvegarde, dans le même dossier.": {
+"en": "The head.yw of the same save is also needed, in the same folder.",
+"ja": "同じセーブデータの head.yw も同じフォルダーに必要です。",
+"es": "También hace falta el head.yw de la misma partida, en la misma carpeta.",
+"it": "Serve anche il file head.yw dello stesso salvataggio, nella stessa cartella.",
+"de": "Die head.yw desselben Spielstands wird ebenfalls im selben Ordner benötigt.",
+"nl": "De head.yw van dezelfde save is ook nodig, in dezelfde map.",
+"ru": "Нужен также head.yw от того же сохранения, в той же папке."
+},
+"game1.yw et head.yw ne vont pas ensemble, ou ce n'est pas une sauvegarde de Yo-kai Watch 3.": {
+"en": "game1.yw and head.yw do not belong together, or this is not a Yo-kai Watch 3 save.",
+"ja": "game1.yw と head.yw の組み合わせが違うか、妖怪ウォッチ3のセーブデータではありません。",
+"es": "game1.yw y head.yw no van juntos, o no es una partida de Yo-kai Watch 3.",
+"it": "game1.yw e head.yw non corrispondono, o non è un salvataggio di Yo-kai Watch 3.",
+"de": "game1.yw und head.yw gehören nicht zusammen, oder es ist kein Spielstand von Yo-kai Watch 3.",
+"nl": "game1.yw en head.yw horen niet bij elkaar, of dit is geen save van Yo-kai Watch 3.",
+"ru": "game1.yw и head.yw не соответствуют друг другу, или это не сохранение Yo-kai Watch 3."
+},
+"Vérification après écriture échouée, rien n’a été enregistré": {
+"en": "The check after writing failed, nothing was saved",
+"ja": "書き込み後の確認に失敗したため、保存されていません",
+"es": "Falló la comprobación tras escribir; no se guardó nada",
+"it": "Verifica dopo la scrittura non riuscita, nulla è stato salvato",
+"de": "Prüfung nach dem Schreiben fehlgeschlagen, nichts wurde gespeichert",
+"nl": "De controle na het schrijven is mislukt, er is niets opgeslagen",
+"ru": "Проверка после записи не удалась, ничего не сохранено"
+},
+"Sauvegarde de Yo-kai Watch 3 : ": {
+"en": "Yo-kai Watch 3 save: ",
+"ja": "妖怪ウォッチ3のセーブデータ：",
+"es": "Partida de Yo-kai Watch 3: ",
+"it": "Salvataggio di Yo-kai Watch 3: ",
+"de": "Spielstand von Yo-kai Watch 3: ",
+"nl": "Save van Yo-kai Watch 3: ",
+"ru": "Сохранение Yo-kai Watch 3: "
+},
+"Rôle de la plupart de ces valeurs non confirmé : modifie-les seulement pour tester, sur une copie.\nConnus : w12 = expérience, w13 = PV (16 bits bas), w18 = niveau (octet haut). L'ordre (w19) et le lien (w22) sont verrouillés.": {
+"en": "The role of most of these values is unconfirmed: only change them for testing, on a copy.\nKnown: w12 = experience, w13 = HP (low 16 bits), w18 = level (high byte). Order (w19) and link (w22) are locked.",
+"ja": "ほとんどの値の役割は未確認です。コピーでのテストにだけ使ってください。\n判明分：w12 = 経験値、w13 = HP（下位16ビット）、w18 = レベル（上位バイト）。w19 と w22 は変更できません。",
+"es": "La función de la mayoría de estos valores no está confirmada: cámbialos solo para probar, en una copia.\nConocidos: w12 = experiencia, w13 = PV (16 bits bajos), w18 = nivel (byte alto). w19 y w22 están bloqueados.",
+"it": "Il ruolo della maggior parte di questi valori non è confermato: modificali solo per prova, su una copia.\nNoti: w12 = esperienza, w13 = PS (16 bit bassi), w18 = livello (byte alto). w19 e w22 sono bloccati.",
+"de": "Die Bedeutung der meisten Werte ist nicht bestätigt: Ändere sie nur zum Testen, an einer Kopie.\nBekannt: w12 = Erfahrung, w13 = LP (untere 16 Bit), w18 = Level (oberes Byte). w19 und w22 sind gesperrt.",
+"nl": "De rol van de meeste waarden is niet bevestigd: wijzig ze alleen om te testen, op een kopie.\nBekend: w12 = ervaring, w13 = HP (lage 16 bits), w18 = level (hoge byte). w19 en w22 zijn vergrendeld.",
+"ru": "Назначение большинства значений не подтверждено: меняйте их только для проверки, на копии.\nИзвестно: w12 = опыт, w13 = HP (младшие 16 бит), w18 = уровень (старший байт). w19 и w22 заблокированы."
+},
+"L'espèce ne peut pas être nulle.": {
+"en": "The species cannot be zero.",
+"ja": "種類を0にはできません。",
+"es": "La especie no puede ser cero.",
+"it": "La specie non può essere zero.",
+"de": "Die Art darf nicht null sein.",
+"nl": "De soort mag niet nul zijn.",
+"ru": "Вид не может быть нулевым."
+},
+"Valeur hexadécimale invalide.": {
+"en": "Invalid hexadecimal value.",
+"ja": "16進数の値が正しくありません。",
+"es": "Valor hexadecimal no válido.",
+"it": "Valore esadecimale non valido.",
+"de": "Ungültiger Hexadezimalwert.",
+"nl": "Ongeldige hexadecimale waarde.",
+"ru": "Неверное шестнадцатеричное значение."
+},
+"espèce (hash)": {
+"en": "species (hash)",
+"ja": "種類（ハッシュ）",
+"es": "especie (hash)",
+"it": "specie (hash)",
+"de": "Art (Hash)",
+"nl": "soort (hash)",
+"ru": "вид (хеш)"
+},
+"w9 (rôle incertain)": {
+"en": "w9 (uncertain)",
+"ja": "w9（不明）",
+"es": "w9 (incierto)",
+"it": "w9 (incerto)",
+"de": "w9 (unklar)",
+"nl": "w9 (onzeker)",
+"ru": "w9 (неясно)"
+},
+"w10 (rôle incertain)": {
+"en": "w10 (uncertain)",
+"ja": "w10（不明）",
+"es": "w10 (incierto)",
+"it": "w10 (incerto)",
+"de": "w10 (unklar)",
+"nl": "w10 (onzeker)",
+"ru": "w10 (неясно)"
+},
+"w11 (rôle incertain)": {
+"en": "w11 (uncertain)",
+"ja": "w11（不明）",
+"es": "w11 (incierto)",
+"it": "w11 (incerto)",
+"de": "w11 (unklar)",
+"nl": "w11 (onzeker)",
+"ru": "w11 (неясно)"
+},
+"expérience": {
+"en": "experience",
+"ja": "経験値",
+"es": "experiencia",
+"it": "esperienza",
+"de": "Erfahrung",
+"nl": "ervaring",
+"ru": "опыт"
+},
+"PV (bas) / état (haut)": {
+"en": "HP (low) / state (high)",
+"ja": "HP（下位）/ 状態（上位）",
+"es": "PV (bajo) / estado (alto)",
+"it": "PS (basso) / stato (alto)",
+"de": "LP (unten) / Zustand (oben)",
+"nl": "HP (laag) / status (hoog)",
+"ru": "HP (мл.) / состояние (ст.)"
+},
+"niveau (octet haut)": {
+"en": "level (high byte)",
+"ja": "レベル（上位バイト）",
+"es": "nivel (byte alto)",
+"it": "livello (byte alto)",
+"de": "Level (oberes Byte)",
+"nl": "level (hoge byte)",
+"ru": "уровень (ст. байт)"
+},
+"ordre (verrouillé)": {
+"en": "order (locked)",
+"ja": "順番（変更不可）",
+"es": "orden (bloqueado)",
+"it": "ordine (bloccato)",
+"de": "Reihenfolge (gesperrt)",
+"nl": "volgorde (vergrendeld)",
+"ru": "порядок (заблок.)"
+},
+"tribu / attitude": {
+"en": "tribe / attitude",
+"ja": "種族 / 行動",
+"es": "tribu / actitud",
+"it": "tribù / atteggiamento",
+"de": "Stamm / Haltung",
+"nl": "stam / houding",
+"ru": "племя / поведение"
+},
+"lien (verrouillé)": {
+"en": "link (locked)",
+"ja": "リンク（変更不可）",
+"es": "enlace (bloqueado)",
+"it": "collegamento (bloccato)",
+"de": "Verknüpfung (gesperrt)",
+"nl": "koppeling (vergrendeld)",
+"ru": "связь (заблок.)"
+}
+}
